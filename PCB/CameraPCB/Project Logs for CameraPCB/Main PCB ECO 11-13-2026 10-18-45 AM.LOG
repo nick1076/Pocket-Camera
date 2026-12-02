@@ -1,0 +1,19 @@
+Add Pin To Net: Unknown Pin: Pin B1-0
+Add Pin To Net: Unknown Pin: Pin B1-1
+Added Pin To Net: NetName=3V3 Pin=J2-1
+Added Pin To Net: NetName=LEDK Pin=J2-2
+Added Pin To Net: NetName=3V3 Pin=J2-3
+Added Pin To Net: NetName=3V3 Pin=J2-4
+Added Pin To Net: NetName=GND Pin=J2-5
+Added Pin To Net: NetName=GND Pin=J2-6
+Added Pin To Net: NetName=RES Pin=J2-7
+Added Pin To Net: NetName=CS Pin=J2-8
+Added Pin To Net: NetName=SCK Pin=J2-9
+Added Pin To Net: NetName=DC Pin=J2-10
+Added Pin To Net: NetName=MOSI Pin=J2-11
+Added Pin To Net: NetName=TE Pin=J2-12
+Added Pin To Net: NetName=GND Pin=J2-13
+Added Pin To Net: NetName=GND Pin=J2-14
+Added Pin To Net: NetName=GND Pin=J2-15
+Add Class Member: Failed to add class member : Component B1 LiPo
+Added Member To Class: ClassName=Main Member=Component J2 FH35C-15S-0.3SHW(50)

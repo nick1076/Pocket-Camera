@@ -1,0 +1,94 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\nniles\OneDrive - D3 Embedded\Desktop\Pocket-Camera\PCB\CameraPCB\Main.PcbDoc
+Date     : 11/13/2026
+Time     : 10:33:01 AM
+
+WARNING: Zero hole size multi-layer pad(s) detected
+   Pad U2-5(4022.402mil,1862.402mil) on Multi-Layer on Net 3V3
+   Pad U2-1(3929.882mil,1862.402mil) on Multi-Layer on Net LDO_IN
+   Pad U2-2(3929.882mil,1825mil) on Multi-Layer on Net GND
+
+Processing Rule : Clearance Constraint (Gap=5mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=12mil) (Max=1000mil) (Preferred=12mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5mil) (Max=1000mil) (Preferred=5mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=20mil) (Max=1000mil) (Preferred=20mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=6mil) (Max=50mil) (Preferred=6mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=6mil) (Max=1000mil) (Preferred=6mil) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=11.811mil) (Conductor Width=5mil) (Air Gap=5mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (InPadClass('PowerPads'))
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=6mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=11.811mil) (Max=248.031mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=6mil) (All),(All)
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-1(3587.677mil,3830.118mil) on Bottom Layer And Pad J2-3(3564.055mil,3830.118mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.748mil < 6mil) Between Pad J2-1(3587.677mil,3830.118mil) on Bottom Layer And Pad J2-S1(3615.236mil,3819.291mil) on Bottom Layer [Bottom Solder] Mask Sliver [5.748mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-10(3481.378mil,3716.929mil) on Bottom Layer And Pad J2-12(3457.756mil,3716.929mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-10(3481.378mil,3716.929mil) on Bottom Layer And Pad J2-8(3505mil,3716.929mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-11(3469.567mil,3830.118mil) on Bottom Layer And Pad J2-13(3445.945mil,3830.118mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-11(3469.567mil,3830.118mil) on Bottom Layer And Pad J2-9(3493.189mil,3830.118mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-12(3457.756mil,3716.929mil) on Bottom Layer And Pad J2-14(3434.134mil,3716.929mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-13(3445.945mil,3830.118mil) on Bottom Layer And Pad J2-15(3422.323mil,3830.118mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.748mil < 6mil) Between Pad J2-15(3422.323mil,3830.118mil) on Bottom Layer And Pad J2-S2(3394.764mil,3819.291mil) on Bottom Layer [Bottom Solder] Mask Sliver [5.748mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-2(3575.866mil,3716.929mil) on Bottom Layer And Pad J2-4(3552.244mil,3716.929mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-3(3564.055mil,3830.118mil) on Bottom Layer And Pad J2-5(3540.433mil,3830.118mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-4(3552.244mil,3716.929mil) on Bottom Layer And Pad J2-6(3528.622mil,3716.929mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-5(3540.433mil,3830.118mil) on Bottom Layer And Pad J2-7(3516.811mil,3830.118mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-6(3528.622mil,3716.929mil) on Bottom Layer And Pad J2-8(3505mil,3716.929mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (3.78mil < 6mil) Between Pad J2-7(3516.811mil,3830.118mil) on Bottom Layer And Pad J2-9(3493.189mil,3830.118mil) on Bottom Layer [Bottom Solder] Mask Sliver [3.78mil]
+Rule Violations :15
+
+Processing Rule : Silk To Solder Mask (Clearance=5mil) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5mil) Between Pad J1-1(3148.701mil,2190.079mil) on Multi-Layer And Track (3115mil,1410mil)(3115mil,3410mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 5mil) Between Pad J1-2(3148.701mil,1849.921mil) on Multi-Layer And Track (3115mil,1410mil)(3115mil,3410mil) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mil]
+Rule Violations :2
+
+Processing Rule : Silk to Silk (Clearance=5mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Board Clearance Constraint (Gap=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=71497.938mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 17
+Waived Violations : 0
+Time Elapsed        : 00:00:00
